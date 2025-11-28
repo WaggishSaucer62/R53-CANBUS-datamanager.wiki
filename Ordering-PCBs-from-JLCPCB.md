@@ -7,6 +7,8 @@ For the main PCB, you can either order just the PCB, or if you do not want to so
 <img width="818" height="191" alt="image" src="https://github.com/user-attachments/assets/80d553e8-0268-4d43-8d38-4e85a6e19b4a" />
 
 
+***
+
 
 2. For PCBs that need assembly, tick PCB Assembly at the bottom, complete the settings you want (my recommendations are below), and on the next screen after clicking "next" on the right a couple times, you will be prompted to upload the BOM and CPL (PNP) xlsx files.
 
