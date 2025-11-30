@@ -1,7 +1,7 @@
 These are the exact parts and links that I used:
 
 * ESP32 38pin, get the TYPE-C or micro b CP2102 version [link](https://www.aliexpress.com/item/1005006792285064.html?spm=a2g0o.order_list.order_list_main.5.6f641802ChDq3v)
-* ARGB strips, I got the 60 x 1m strip from this link, but the spacing is a bit large, so if possible get ones spaced 74 or higher. [link](https://www.aliexpress.com/item/1005006425763012.html?spm=a2g0o.order_list.order_list_main.11.6f641802ChDq3v)
+* ARGB strips, I got the 60 x 1m strip from this link, but the spacing is a bit large, so if possible get ones spaced 74 or higher with a WS2812B controller. [link](https://www.aliexpress.com/item/1005006425763012.html?spm=a2g0o.order_list.order_list_main.11.6f641802ChDq3v)
 * Wires to easily connect and disconnect it from the car, I like the 2.0mm pitch version [link](https://www.aliexpress.com/item/1005007617385129.html?spm=a2g0o.order_list.order_list_main.17.6f641802ChDq3v)
 * Display and SD card reader, get the ILI9341 With Touch version:  [link](https://www.aliexpress.com/item/1005008878803451.html?spm=a2g0o.order_list.order_list_main.39.6f641802ChDq3v)
 * CAN module [link](https://www.aliexpress.com/item/1005006825533889.html?spm=a2g0o.order_list.order_list_main.44.6f641802ChDq3v)
