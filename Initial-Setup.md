@@ -1,3 +1,3 @@
 1. The SD card must be first formatted with FAT32, this will wipe all data on it, so ensure there is nothing of value on it beforehand.
-2. Copy the config.toml onto the SD card, customize any values and settings inside it as desired.
+2. Copy the config.cfg file onto the SD card, customize any values and settings inside it as desired, following the associated wiki page for directions if needed.
 3. Insert SD card and power the device, if everything was done correctly, it should boot onto the main screen with an arc dial in the center, if not, a red screen should appear warning of anything unexpected or failing to initialize.
