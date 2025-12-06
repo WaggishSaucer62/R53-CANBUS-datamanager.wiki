@@ -9,6 +9,6 @@ dragCoeff=0.39 -> Drag coefficient\
 frontalArea=1.98 -> Frontal area in m^2\
 loggingRate=500 -> interval to log data at in ms, note that lowering it too far can have performance and file size impacts.\
 loggingToggle=0\
-mass=1215 -> mass of the car in kg.\
+mass=1215 -> mass of the car in kg, set this to the full weight of the car and everything inside it except for fuel.\
 screen=0\
 screenBrightness=100
