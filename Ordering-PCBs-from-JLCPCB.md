@@ -9,8 +9,8 @@
 ***
 
 
-THE MAIN PCB IS NOT CORRECTLY CONFIGURED FOR ASSEMBLY BY JLC PCB CURRENTLY.
-~~2. For PCBs that need assembly, tick PCB Assembly at the bottom, complete the settings you want (my recommendations are below), and on the next screen after clicking "next" on the right a couple times, you will be prompted to upload the BOM and CPL (PNP) xlsx files.~~
+THE MAIN PCB IS NOT CORRECTLY CONFIGURED FOR ASSEMBLY BY JLC PCB CURRENTLY. THESE INSTRUCTIONS ARE THEREFORE ONLY RELEVANT TO THE POWER FILTER.
+2. For PCBs that need assembly, tick PCB Assembly at the bottom, complete the settings you want (my recommendations are below), and on the next screen after clicking "next" on the right a couple times, you will be prompted to upload the BOM and CPL (PNP) xlsx files.
 
 <img width="594" height="382" alt="image" src="https://github.com/user-attachments/assets/f23ed1eb-9e7d-416c-b518-760c07ccd87c" />
 
@@ -18,9 +18,9 @@ THE MAIN PCB IS NOT CORRECTLY CONFIGURED FOR ASSEMBLY BY JLC PCB CURRENTLY.
 
 
 
-~~It may give a prompt saying some parts won't be assembled due to missing data, this is fine, I left some components out of pick and place either because of high cost, or because they must be manually done, you can just click continue, assuming you did upload the correct files.~~
+It may give a prompt saying some parts won't be assembled due to missing data, this is fine, I left some components out of pick and place either because of high cost, or because they must be manually done, you can just click continue, assuming you did upload the correct files.
 
 <img width="482" height="194" alt="image" src="https://github.com/user-attachments/assets/f25edac8-d2f6-496e-8a3c-3bd2acde92c5" />
 
 
-~~Click next through the remaining pages to complete the order.~~
+Click next through the remaining pages to complete the order.
