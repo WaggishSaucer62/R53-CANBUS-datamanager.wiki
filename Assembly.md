@@ -40,7 +40,8 @@ My parts are a bit messy since they've been reused, re-soldered, and modified, s
 
 ***
 
-9. Solder the LED strip to the pads for it, ensure the wires connect to the correct pads. Solder the 2.54mm spaced headers to the PCB, note that the headers for the screen are mounted on the rear of the PCB, the side without text.
+9. Solder the LED strip to the pads for it, ensure the wires connect to the correct pads. Solder the 2.54mm spaced headers to the PCB, note that the headers for the screen are mounted on the rear of the PCB, the side without text.\
+NOTE: I have since discovered that socketing the buck converter instead of using solid wire to connect it to the PCB can create stability issues. Do not solder on a header for it like shown in the image, instead solder the buck converter straight to the board, or if you are using a power filter, solder that to the board.
 ![IMG_3835](https://github.com/user-attachments/assets/a1b3eba1-a527-42ec-bbd7-f23296b608ba)
 ![IMG_3836](https://github.com/user-attachments/assets/fb04bd3c-50c3-4f49-aa38-4d87c21ba11d)
 
