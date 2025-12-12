@@ -8,4 +8,4 @@ These are the exact parts and links that I used:
 * Buck converter: [link](https://www.aliexpress.com/item/1005007092498838.html?spm=a2g0o.order_list.order_list_main.229.6f641802ChDq3v)
 * Wires for tacho cable if you want a splitter, get both a male and female end, one with 15cm of wire preattached [link](https://www.aliexpress.com/item/1005004188142201.html?spm=a2g0o.order_list.order_list_main.34.6f641802ChDq3v)
 * Main PCB
-* Power filtering PCB (May not be necessary for all cars, may be included in future PCBs DELETE THIS IF IT DOESN'T ACTUALLY FIX IT)
+* Power filtering PCB (May not be necessary for all cars, but I found it resolved car locking issues and bootlooping when powered off of the car.)
